@@ -1,0 +1,19 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Singleton Authenticator">
+    <mxGraphModel dx="914" dy="565" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="authenticator" value="&lt;b&gt;Authenticator&lt;/b&gt;&lt;br&gt;&lt;br&gt;- instance: Authenticator&lt;br&gt;- users: Map&lt;br&gt;- sessions: Map&lt;br&gt;&lt;br&gt;+ getInstance(): Authenticator&lt;br&gt;+ register(username, password, role): Object&lt;br&gt;+ login(username, password): string&lt;br&gt;+ logout(sessionToken): boolean&lt;br&gt;+ isAuthenticated(sessionToken): boolean&lt;br&gt;+ getSession(sessionToken): Object | null&lt;br&gt;+ getInfo(): string" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="260" y="160" width="310" height="260" as="geometry" />
+        </mxCell>
+        <mxCell id="client" value="&lt;b&gt;Client code&lt;/b&gt;&lt;br&gt;&lt;br&gt;Authenticator.getInstance()" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="60" y="240" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="edge" value="uses" style="endArrow=block;html=1;rounded=0;" edge="1" parent="1" source="client" target="authenticator">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,40 @@
+<mxfile host="app.diagrams.net" modified="2026-05-06T20:00:00.000Z" agent="Codex" version="24.7.17">
+  <diagram id="builder-class-diagram" name="Builder Class Diagram">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="character" value="Character&#xa;--------------------&#xa;+ name&#xa;+ characterType&#xa;+ height&#xa;+ bodyType&#xa;+ hairColor&#xa;+ eyeColor&#xa;+ clothes&#xa;+ inventory&#xa;+ actions&#xa;--------------------&#xa;+ getInfo()" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="60" width="250" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="builder" value="CharacterBuilder&#xa;--------------------&#xa;+ setName()&#xa;+ setHeight()&#xa;+ setBodyType()&#xa;+ setHairColor()&#xa;+ setEyeColor()&#xa;+ setClothes()&#xa;+ addInventoryItem()&#xa;+ build()" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="390" width="250" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="heroBuilder" value="HeroBuilder&#xa;--------------------&#xa;+ setName(name)&#xa;+ setHeight(height)&#xa;+ setBodyType(bodyType)&#xa;+ setHairColor(hairColor)&#xa;+ setEyeColor(eyeColor)&#xa;+ setClothes(clothes)&#xa;+ addInventoryItem(item)&#xa;+ addGoodDeed(deed)&#xa;+ build()" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="390" width="270" height="260" as="geometry" />
+        </mxCell>
+        <mxCell id="enemyBuilder" value="EnemyBuilder&#xa;--------------------&#xa;+ setName(name)&#xa;+ setHeight(height)&#xa;+ setBodyType(bodyType)&#xa;+ setHairColor(hairColor)&#xa;+ setEyeColor(eyeColor)&#xa;+ setClothes(clothes)&#xa;+ addInventoryItem(item)&#xa;+ addEvilDeed(deed)&#xa;+ build()" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="740" y="390" width="270" height="260" as="geometry" />
+        </mxCell>
+        <mxCell id="director" value="CharacterDirector&#xa;--------------------&#xa;+ createDreamHero(builder)&#xa;+ createMainEnemy(builder)" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="760" y="80" width="260" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="hero-inherits" value="extends" style="endArrow=block;endFill=0;html=1;rounded=0;" edge="1" parent="1" source="heroBuilder" target="builder">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="enemy-inherits" value="extends" style="endArrow=block;endFill=0;html=1;rounded=0;" edge="1" parent="1" source="enemyBuilder" target="builder">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="director-uses" value="uses" style="endArrow=open;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="director" target="builder">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hero-creates" value="creates" style="endArrow=open;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="heroBuilder" target="character">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="enemy-creates" value="creates" style="endArrow=open;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="enemyBuilder" target="character">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

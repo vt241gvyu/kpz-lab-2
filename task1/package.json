@@ -1,0 +1,11 @@
+{
+  "name": "subscription-factory-method-lab",
+  "version": "1.0.0",
+  "description": "Node.js lab work for Factory Method pattern",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "ISC"
+}

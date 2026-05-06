@@ -1,0 +1,11 @@
+{
+  "name": "task-5-builder",
+  "version": "1.0.0",
+  "description": "Laboratory task for Builder pattern in Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "ISC"
+}

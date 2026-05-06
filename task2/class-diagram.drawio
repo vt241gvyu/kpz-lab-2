@@ -1,0 +1,160 @@
+<mxfile host="app.diagrams.net" modified="2026-05-05T00:00:00.000Z" agent="Codex" version="24.7.17">
+  <diagram id="abstract-factory-devices" name="Class Diagram">
+    <mxGraphModel dx="1800" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="deviceFactory" value="DeviceFactory&#xa;--------------------&#xa;createLaptop()&#xa;createNetbook()&#xa;createEBook()&#xa;createSmartphone()" style="swimlane;fontStyle=1;align=center;verticalAlign=top;horizontal=1;startSize=28;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="610" y="40" width="300" height="150" as="geometry" />
+        </mxCell>
+
+        <mxCell id="iproneFactory" value="IProneFactory&#xa;--------------------&#xa;createLaptop()&#xa;createNetbook()&#xa;createEBook()&#xa;createSmartphone()" style="swimlane;fontStyle=1;align=center;verticalAlign=top;horizontal=1;startSize=28;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="260" width="250" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="kiaomiFactory" value="KiaomiFactory&#xa;--------------------&#xa;createLaptop()&#xa;createNetbook()&#xa;createEBook()&#xa;createSmartphone()" style="swimlane;fontStyle=1;align=center;verticalAlign=top;horizontal=1;startSize=28;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="635" y="260" width="250" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="balaxyFactory" value="BalaxyFactory&#xa;--------------------&#xa;createLaptop()&#xa;createNetbook()&#xa;createEBook()&#xa;createSmartphone()" style="swimlane;fontStyle=1;align=center;verticalAlign=top;horizontal=1;startSize=28;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="990" y="260" width="250" height="145" as="geometry" />
+        </mxCell>
+
+        <mxCell id="laptop" value="Laptop&#xa;--------------------&#xa;brand&#xa;model&#xa;price&#xa;description&#xa;--------------------&#xa;getInfo()" style="swimlane;fontStyle=1;align=center;verticalAlign=top;horizontal=1;startSize=28;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="520" width="230" height="185" as="geometry" />
+        </mxCell>
+        <mxCell id="netbook" value="Netbook&#xa;--------------------&#xa;brand&#xa;model&#xa;price&#xa;description&#xa;--------------------&#xa;getInfo()" style="swimlane;fontStyle=1;align=center;verticalAlign=top;horizontal=1;startSize=28;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="520" width="230" height="185" as="geometry" />
+        </mxCell>
+        <mxCell id="ebook" value="EBook&#xa;--------------------&#xa;brand&#xa;model&#xa;price&#xa;description&#xa;--------------------&#xa;getInfo()" style="swimlane;fontStyle=1;align=center;verticalAlign=top;horizontal=1;startSize=28;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="780" y="520" width="230" height="185" as="geometry" />
+        </mxCell>
+        <mxCell id="smartphone" value="Smartphone&#xa;--------------------&#xa;brand&#xa;model&#xa;price&#xa;description&#xa;--------------------&#xa;getInfo()" style="swimlane;fontStyle=1;align=center;verticalAlign=top;horizontal=1;startSize=28;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="520" width="230" height="185" as="geometry" />
+        </mxCell>
+
+        <mxCell id="iproneLaptop" value="IProneLaptop" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="790" width="190" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="iproneNetbook" value="IProneNetbook" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="790" width="190" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="iproneEBook" value="IProneEBook" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="790" width="190" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="iproneSmartphone" value="IProneSmartphone" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1160" y="790" width="190" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="kiaomiLaptop" value="KiaomiLaptop" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="900" width="190" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="kiaomiNetbook" value="KiaomiNetbook" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="900" width="190" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="kiaomiEBook" value="KiaomiEBook" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="900" width="190" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="kiaomiSmartphone" value="KiaomiSmartphone" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1160" y="900" width="190" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="balaxyLaptop" value="BalaxyLaptop" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="1010" width="190" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="balaxyNetbook" value="BalaxyNetbook" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="1010" width="190" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="balaxyEBook" value="BalaxyEBook" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="1010" width="190" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="balaxySmartphone" value="BalaxySmartphone" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1160" y="1010" width="190" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge-iprone-factory-base" value="" style="endArrow=block;endFill=0;html=1;rounded=0;" edge="1" parent="1" source="iproneFactory" target="deviceFactory">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-kiaomi-factory-base" value="" style="endArrow=block;endFill=0;html=1;rounded=0;" edge="1" parent="1" source="kiaomiFactory" target="deviceFactory">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-balaxy-factory-base" value="" style="endArrow=block;endFill=0;html=1;rounded=0;" edge="1" parent="1" source="balaxyFactory" target="deviceFactory">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge-iprone-laptop-base" value="" style="endArrow=block;endFill=0;html=1;rounded=0;" edge="1" parent="1" source="iproneLaptop" target="laptop">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-kiaomi-laptop-base" value="" style="endArrow=block;endFill=0;html=1;rounded=0;" edge="1" parent="1" source="kiaomiLaptop" target="laptop">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-balaxy-laptop-base" value="" style="endArrow=block;endFill=0;html=1;rounded=0;" edge="1" parent="1" source="balaxyLaptop" target="laptop">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-iprone-netbook-base" value="" style="endArrow=block;endFill=0;html=1;rounded=0;" edge="1" parent="1" source="iproneNetbook" target="netbook">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-kiaomi-netbook-base" value="" style="endArrow=block;endFill=0;html=1;rounded=0;" edge="1" parent="1" source="kiaomiNetbook" target="netbook">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-balaxy-netbook-base" value="" style="endArrow=block;endFill=0;html=1;rounded=0;" edge="1" parent="1" source="balaxyNetbook" target="netbook">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-iprone-ebook-base" value="" style="endArrow=block;endFill=0;html=1;rounded=0;" edge="1" parent="1" source="iproneEBook" target="ebook">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-kiaomi-ebook-base" value="" style="endArrow=block;endFill=0;html=1;rounded=0;" edge="1" parent="1" source="kiaomiEBook" target="ebook">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-balaxy-ebook-base" value="" style="endArrow=block;endFill=0;html=1;rounded=0;" edge="1" parent="1" source="balaxyEBook" target="ebook">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-iprone-smartphone-base" value="" style="endArrow=block;endFill=0;html=1;rounded=0;" edge="1" parent="1" source="iproneSmartphone" target="smartphone">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-kiaomi-smartphone-base" value="" style="endArrow=block;endFill=0;html=1;rounded=0;" edge="1" parent="1" source="kiaomiSmartphone" target="smartphone">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-balaxy-smartphone-base" value="" style="endArrow=block;endFill=0;html=1;rounded=0;" edge="1" parent="1" source="balaxySmartphone" target="smartphone">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge-iprone-create-laptop" value="creates" style="endArrow=open;html=1;rounded=0;dashed=1;" edge="1" parent="1" source="iproneFactory" target="iproneLaptop">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-iprone-create-netbook" value="creates" style="endArrow=open;html=1;rounded=0;dashed=1;" edge="1" parent="1" source="iproneFactory" target="iproneNetbook">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-iprone-create-ebook" value="creates" style="endArrow=open;html=1;rounded=0;dashed=1;" edge="1" parent="1" source="iproneFactory" target="iproneEBook">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-iprone-create-smartphone" value="creates" style="endArrow=open;html=1;rounded=0;dashed=1;" edge="1" parent="1" source="iproneFactory" target="iproneSmartphone">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-kiaomi-create-laptop" value="creates" style="endArrow=open;html=1;rounded=0;dashed=1;" edge="1" parent="1" source="kiaomiFactory" target="kiaomiLaptop">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-kiaomi-create-netbook" value="creates" style="endArrow=open;html=1;rounded=0;dashed=1;" edge="1" parent="1" source="kiaomiFactory" target="kiaomiNetbook">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-kiaomi-create-ebook" value="creates" style="endArrow=open;html=1;rounded=0;dashed=1;" edge="1" parent="1" source="kiaomiFactory" target="kiaomiEBook">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-kiaomi-create-smartphone" value="creates" style="endArrow=open;html=1;rounded=0;dashed=1;" edge="1" parent="1" source="kiaomiFactory" target="kiaomiSmartphone">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-balaxy-create-laptop" value="creates" style="endArrow=open;html=1;rounded=0;dashed=1;" edge="1" parent="1" source="balaxyFactory" target="balaxyLaptop">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-balaxy-create-netbook" value="creates" style="endArrow=open;html=1;rounded=0;dashed=1;" edge="1" parent="1" source="balaxyFactory" target="balaxyNetbook">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-balaxy-create-ebook" value="creates" style="endArrow=open;html=1;rounded=0;dashed=1;" edge="1" parent="1" source="balaxyFactory" target="balaxyEBook">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-balaxy-create-smartphone" value="creates" style="endArrow=open;html=1;rounded=0;dashed=1;" edge="1" parent="1" source="balaxyFactory" target="balaxySmartphone">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

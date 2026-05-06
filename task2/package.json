@@ -1,0 +1,11 @@
+{
+  "name": "device-abstract-factory-lab",
+  "version": "1.0.0",
+  "description": "Node.js lab work for Abstract Factory pattern",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
